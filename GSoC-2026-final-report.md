@@ -140,7 +140,7 @@ For small datasets (5,000-20,000 sequences), the pipeline runs in approximately 
 
 ### Visualisation preview
 
-The following visualisations explore the largest cluster from the full-length sequences dataset, with the cluster representative `MGYP000480482672`.
+The following visualisations explore the largest cluster from the full-length sequences dataset, with the cluster representative `MGYP000480482672`. You can render and explore SSNs like this using the [Jupyter notebook](https://github.com/EBI-Metagenomics/MiSSN/blob/main/notebooks/visualise_ssn.ipynb) provided.
 
 #### The SSN
 Unfiltered network with nodes colored by GOLD biome classifications.
