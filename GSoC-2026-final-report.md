@@ -21,7 +21,7 @@ Designed to meet this need, **MiSSN** is a pipeline that automates the generatio
 
 ## Code
 
-The entirety of the project is open-source under the Apache 2.0 license and managed within the [MiSSN GitHub repository](https://github.com/EBI-Metagenomics/MiSSN).
+The entirety of the project is open-source under the [Apache 2.0 license](https://github.com/EBI-Metagenomics/MiSSN/blob/main/LICENSE) and managed within the [MiSSN GitHub repository](https://github.com/EBI-Metagenomics/MiSSN).
 
 ## What was built
 
