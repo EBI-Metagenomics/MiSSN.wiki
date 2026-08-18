@@ -1,1 +1,7 @@
-Welcome to the MiSSN wiki!
+**MiSSN** is a scalable computational pipeline designed to construct, annotate, and visualise Sequence Similarity Networks (SSNs) for large-scale protein datasets, specifically targeting the MGnify database.
+
+The workflow takes a FASTA file as input and uses MMseqs2 `linclust` for pre-clustering to reduce sequence redundancy, then runs DIAMOND `blastp` to compute precise all-vs-all pairwise alignments. This combination uses the fast heuristic of MMseqs2 to reduce the amount of pairwise alignments that need to be performed, while still generating the precise pairwise identity values that are needed to create SSNs using DIAMOND `blastp`.
+
+To build the networks, MiSSN uses DuckDB to process the edge lists relationally. During this step, the pipeline annotates the graph by mapping protein metadata—specifically GOLD biome classifications and Pfam accessions—directly onto the node attributes. The resulting networks are exported as Apache Parquet files, formatted for direct input into visualisation tools like Cosmograph and Cytoscape. The project consists of the core Bash/Python pipeline, and Jupyter notebooks for data exploration and parameter tuning.
+
+[[Check out the GSoC 2026 final report!|GSoC 2026 final report]]
